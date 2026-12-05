@@ -428,7 +428,7 @@ __metadata:
     jest-fetch-mock: ^3.0.3
     nock: ^12.0.3
     qs: ^6.9.1
-    redux: ^4.1.2
+    redux: ^4.2.1
     tslib: ^2.3.0
     typescript: ^4.5.5
     utility-types: ^3.10.0
@@ -463,7 +463,7 @@ __metadata:
     react-dom: ^17.0.2
     react-query: ^3.32.1
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
     tslib: ^2.3.0
     typescript: ^4.5.5
     utility-types: ^3.10.0
@@ -476,7 +476,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -512,7 +512,7 @@ __metadata:
     "@wordpress/i18n": ^4.2.4
     react: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -602,7 +602,7 @@ __metadata:
     react-dom: ^17.0.2
     react-query: ^3.32.1
     react-redux: ^7.2.6
-    redux: ^4.1.2
+    redux: ^4.2.1
     redux-thunk: ^2.3.0
     webpack: ^5.63.0
     webpack-bundle-analyzer: ^4.5.0
@@ -650,7 +650,7 @@ __metadata:
     react-dom: ^17.0.2
     react-query: ^3.32.1
     react-redux: ^7.2.6
-    redux: ^4.1.2
+    redux: ^4.2.1
     redux-thunk: ^2.3.0
     webpack: ^5.63.0
     webpack-bundle-analyzer: ^4.5.0
@@ -772,7 +772,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -788,7 +788,7 @@ __metadata:
     postcss: ^8.4.5
     react: ^17.0.2
     react-dom: ^17.0.2
-    redux: ^4.1.2
+    redux: ^4.2.1
     tslib: ^2.3.0
     typescript: ^4.5.5
     webpack: ^5.65.0
@@ -837,7 +837,7 @@ __metadata:
     "@wordpress/element": ^4.0.4
     "@wordpress/i18n": ^4.2.4
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -879,7 +879,7 @@ __metadata:
     typescript: ^4.5.5
   peerDependencies:
     "@emotion/react": ^11.4.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -953,7 +953,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     react-redux: ^7.2.6
-    redux: ^4.1.2
+    redux: ^4.2.1
     redux-thunk: ^2.3.0
     webpack: ^5.65.0
     webpack-bundle-analyzer: ^4.5.0
@@ -993,7 +993,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
     webpack: ^5.65.0
   languageName: unknown
   linkType: soft
@@ -1017,7 +1017,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     react-router-dom: ^5.1.2
-    redux: ^4.1.2
+    redux: ^4.2.1
     tslib: ^2.3.0
     typescript: ^4.5.5
   peerDependencies:
@@ -1051,7 +1051,7 @@ __metadata:
     "@wordpress/data": ^6.1.5
     react: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -1084,7 +1084,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -1146,7 +1146,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
     tslib: ^2.3.0
     typescript: ^4.5.5
     webpack: ^5.65.0
@@ -1189,7 +1189,7 @@ __metadata:
     "@wordpress/data": ^6.1.5
     react: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -1201,7 +1201,7 @@ __metadata:
     "@wordpress/is-shallow-equal": ^4.2.1
     "@wordpress/warning": ^2.2.2
     lodash: ^4.17.21
-    redux: ^4.1.2
+    redux: ^4.2.1
     redux-thunk: ^2.3.0
     tslib: ^2.3.0
     typescript: ^4.5.5
@@ -1351,7 +1351,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -1419,7 +1419,7 @@ __metadata:
     react: ^17.0.2
     react-dom: ^17.0.2
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
     tinymce: ^5.0.0
     webpack: ^5.65.0
   languageName: unknown
@@ -1449,7 +1449,7 @@ __metadata:
     typescript: ^4.5.5
   peerDependencies:
     "@emotion/react": ^11.4.1
-    redux: ^4.1.2
+    redux: ^4.2.1
   languageName: unknown
   linkType: soft
 
@@ -1531,7 +1531,7 @@ __metadata:
     react-dom: ^17.0.2
     react-popper: ^2.2.5
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
     utility-types: ^3.10.0
     wait-for-expect: ^3.0.2
     webpack: ^5.65.0
@@ -12551,7 +12551,7 @@ __metadata:
     react-transition-group: ^4.3.0
     reakit: ^1.2.3
     reakit-utils: ^0.15.1
-    redux: ^4.1.2
+    redux: ^4.2.1
     redux-dynamic-middlewares: ^2.0.0
     redux-mock-store: ^1.5.4
     redux-thunk: ^2.3.0
@@ -31480,12 +31480,12 @@ fsevents@~2.1.2:
   languageName: node
   linkType: hard
 
-"redux@npm:^4.0.0, redux@npm:^4.0.1, redux@npm:^4.0.4, redux@npm:^4.0.5, redux@npm:^4.1.0, redux@npm:^4.1.2":
-  version: 4.1.2
-  resolution: "redux@npm:4.1.2"
+"redux@npm:^4.0.0, redux@npm:^4.0.1, redux@npm:^4.0.4, redux@npm:^4.0.5, redux@npm:^4.1.0, redux@npm:^4.2.1":
+  version: 4.2.1
+  resolution: "redux@npm:4.2.1"
   dependencies:
     "@babel/runtime": ^7.9.2
-  checksum: 3c6af9724bb39ead9d6a7e2bd422f898136d44e0ff3abe8ccafd6be8a6e219ae4f8bea0b154173e42da829979394944ec47a91eea961997eb95d31af60597ebe
+  checksum: 136d98b3d5dbed1cd6279c8c18a6a74c416db98b8a432a46836bdd668475de6279a2d4fd9d1363f63904e00f0678a8a3e7fa532c897163340baf1e71bb42c742
   languageName: node
   linkType: hard
 
@@ -38272,7 +38272,7 @@ testarmada-magellan@11.0.10:
     readline-sync: ^1.4.10
     reakit-utils: ^0.15.1
     recursive-copy: ^2.0.10
-    redux: ^4.1.2
+    redux: ^4.2.1
     replace: ^1.1.5
     request: ^2.88.2
     sass: ^1.37.5
